@@ -1,4 +1,4 @@
-![](https://github.com/bencbartlett/Overmind/blob/master/img/OvermindLogo.png)
+![](https://github.com/bencbartlett/Overmind/blob/master/assets/OvermindLogo.png)
 
 Welcome to the Overmind wiki! 
 
