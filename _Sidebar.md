@@ -1,3 +1,6 @@
+# Overmind wiki
+- [Home](https://github.com/bencbartlett/Overmind/wiki)
+
 # How to use
 - [Flag color codes](https://github.com/bencbartlett/Overmind/wiki/Flag-color-codes)
 
