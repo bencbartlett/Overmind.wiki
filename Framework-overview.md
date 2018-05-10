@@ -1,6 +1,6 @@
 > Most of the content in this Wiki page is adapted from a longer [blog post](https://bencbartlett.wordpress.com/2018/01/15/screeps-1-overlord-overload/) I wrote about redesigning Overmind. Some of the links in this article point to specific points in past commits; content may have changed.
 
-![[AI structural schematic](/assets/AIdiagram.png)](https://raw.githubusercontent.com/bencbartlett/Overmind/master/assets/AIdiagram.png)
+![[AI structural schematic](/assets/AIdiagram.png)](https://raw.githubusercontent.com/bencbartlett/Overmind/master/assets/img/AIdiagram.png)
 
 ## The Overmind heirarchy 
 
