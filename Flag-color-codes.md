@@ -19,12 +19,8 @@ Orange | Orange | Bootstrap: recover from a colony-wide crash or initial spawn
 Orange | Red | InvasionDefense: spawn archer defense creeps to deal with boosted or very large invasion in owned room
 Yellow | * | Logistics directives: resource movement
 Yellow | Yellow | LogisticsRequest: requests resources be dropped at this flag 
-Cyan | * | Lab directives: boosting and mineral management
-Cyan | Cyan | LabMineral: set `lab.mineralType` by writing to `flag.memory.mineralType`
 Grey | * | Targeting directives: marks specific objects to be prioritized during military operations
 Grey | Orange | TargetSiege: prioritize structures at this location for destruction (currently needs to be placed to drill through walls)
-White | * | RoomPlanner directives: planning room layouts 
-White | Green | RPHatchery: place a hatchery here
+White | * | RoomPlanner directives: planning room layouts (room planner must be active)
+White | Green | RPHatchery: place a hatchery here 
 White | Blue | RPCommandCenter: place a commandCenter here
-White | Purple | RPUpgradeSite: place an upgradeSite here
-White | White | (No directive, but used as road routing hints by the room planner.)
