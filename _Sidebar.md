@@ -3,6 +3,8 @@
 
 # How to use
 - [Flag color codes](https://github.com/bencbartlett/Overmind/wiki/Flag-color-codes)
+- [Console commands](https://github.com/bencbartlett/Overmind/wiki/Console-commands)
+- [Room planning](https://github.com/bencbartlett/Overmind/wiki/Room-planning)
 
 # Design articles
 - [Framework overview](https://github.com/bencbartlett/Overmind/wiki/Framework-overview)
