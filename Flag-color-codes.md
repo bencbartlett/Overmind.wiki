@@ -1,6 +1,6 @@
 Overmind uses [`Directive`](https://github.com/bencbartlett/Overmind/blob/master/src/directives/Directive.ts)s as flexible wrappers for flags to serve as conditional attachment points for [`Overlord`](https://github.com/bencbartlett/Overmind/blob/master/src/overlords/Overlord.ts)s, which allow for contextual behavior changes. Directives are categorized by color codes, with the primary color indicating a category and a secondary color indicating the specific type.
 
-This list may not always be kept up to date, but you can see a mapping between flag colors and directives in [this file](https://github.com/bencbartlett/Overmind/blob/master/src/maps/map_directives.ts). 
+This list may not always be kept up to date, but you can see a mapping between flag colors and directives in [this file](https://github.com/bencbartlett/Overmind/blob/master/src/directives/initializer.ts). 
 
 Primary color | Secondary color | Description
 ------------- | --------------- | -----------
