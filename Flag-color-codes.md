@@ -18,7 +18,10 @@ Orange | * | Situational directives: dealing with unexpected or emergency condit
 Orange | Orange | Bootstrap: recover from a colony-wide crash or initial spawn
 Orange | Red | InvasionDefense: spawn archer defense creeps to deal with boosted or very large invasion in owned room
 Yellow | * | Logistics directives: resource movement
-Yellow | Yellow | LogisticsRequest: requests resources be dropped at this flag 
+Yellow | Blue| Haul: create dedicated haulers to bring back resources from a structure (experimental)
+Yellow | Red| TerminalState_Evacuate: triggered upon failing room defenses; evacuates resources in room
+Yellow | Orange | TerminalState_Emergency: maintains an emergency supply of boosts and resources in the room
+Yellow | Orange | TerminalState_Rebuild: pushes resources elsewhere when relocating storage/terminal
 Grey | * | Targeting directives: marks specific objects to be prioritized during military operations
 Grey | Orange | TargetSiege: prioritize structures at this location for destruction (currently needs to be placed to drill through walls)
 White | * | RoomPlanner directives: planning room layouts (only for manual or semiautomatic mode)
