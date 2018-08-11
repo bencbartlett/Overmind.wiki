@@ -21,6 +21,7 @@ Yellow | * | Logistics directives: resource movement
 Yellow | Yellow | LogisticsRequest: requests resources be dropped at this flag 
 Grey | * | Targeting directives: marks specific objects to be prioritized during military operations
 Grey | Orange | TargetSiege: prioritize structures at this location for destruction (currently needs to be placed to drill through walls)
-White | * | RoomPlanner directives: planning room layouts (room planner must be active)
-White | Green | RPHatchery: place a hatchery here 
-White | Blue | RPCommandCenter: place a commandCenter here
+White | * | RoomPlanner directives: planning room layouts (only for manual or semiautomatic mode)
+White | Red | RPBunker: place a bunker here 
+White | Green | ~~RPHatchery: place a hatchery here~~ (deprecated; I recommend bunker layout)
+White | Blue | ~~RPCommandCenter: place a commandCenter here~~ (deprecated; I recommend bunker layout)
