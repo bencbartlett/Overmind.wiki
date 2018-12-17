@@ -2,6 +2,7 @@
 - [Home](https://github.com/bencbartlett/Overmind/wiki)
 
 # How to use
+- [Initial spawn placement](https://github.com/bencbartlett/Overmind/wiki/Placing-your-first-spawn)
 - [Flag color codes](https://github.com/bencbartlett/Overmind/wiki/Flag-color-codes)
 - [Console commands](https://github.com/bencbartlett/Overmind/wiki/Console-commands)
 - [Room planning](https://github.com/bencbartlett/Overmind/wiki/Room-planning)
