@@ -12,8 +12,8 @@ Purple | Yellow | SKOutpost: harvest from a source keeper room (requires RCL7)
 Red | * | Offensive combat directives
 Red | Red | SwarmDestroy (RESTRICTED, experimental): sends squads of destroyers to siege a target
 Red | Purple | ControllerAttack: downgrade a controller in a conquered room
-Red | Orange | Siege (DEPRECATED): spawns "peek-a-boo" dismantlers to assault a room
-Red | Green | HealPoint (DEPRECATED): spawns a healer to sit in a room (usually neighboring a siege target) and heal injured creeps
+Red | Orange | ~~Siege (DEPRECATED)~~: spawns "peek-a-boo" dismantlers to assault a room
+Red | Green | ~~HealPoint (DEPRECATED)~~: spawns a healer to sit in a room (usually neighboring a siege target) and heal injured creeps
 Red | Cyan | Destroy: spawns attacker-healer pairs to assault a room
 Blue | * | Defensive combat directives (automatically placed)
 Blue | Blue | Guard: defends against NPC invaders in a room
